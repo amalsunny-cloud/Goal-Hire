@@ -70,7 +70,7 @@ export default function GoalSettings({
   return (
     <div className="rounded-3xl bg-white p-6 transition-shadow duration-200">
       {/* Header */}
-      <div className="mb-7 flex items-start justify-between gap-4">
+      <div className="mb-5 flex items-start justify-between gap-4">
         <div>
           <h2 className="text-xl text-start font-bold tracking-tight text-slate-900">
             Goal Settings
@@ -88,9 +88,9 @@ export default function GoalSettings({
       </div>
 
       {/* Settings */}
-      <div className="space-y-5">
+      <div className="space-y-3">
         {/* Application Goal */}
-        <div className="rounded-2xl border border-slate-100 bg-slate-50/70 p-4 transition-all duration-200 focus-within:border-blue-200 focus-within:bg-white focus-within:shadow-sm">
+        <div className="rounded-2xl border border-slate-100 bg-slate-50/70 p-2 transition-all duration-200 focus-within:border-blue-200 focus-within:bg-white focus-within:shadow-sm">
           <label
             htmlFor="applicationGoal"
             className="mb-3 flex items-center gap-3"
@@ -101,12 +101,10 @@ export default function GoalSettings({
 
             <span>
               <span className="block text-sm font-semibold text-slate-800">
-                Application Goal
+                Application Goal <span className="text-xs text-slate-400">(Target per month)</span>
               </span>
 
-              <span className="block text-xs text-slate-400">
-                Target applications per month
-              </span>
+              
             </span>
           </label>
 
@@ -116,13 +114,13 @@ export default function GoalSettings({
             value={applicationGoal}
             min={1}
             onChange={(e) => setApplicationGoal(Number(e.target.value))}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm font-medium text-slate-800 placeholder-slate-400 outline-none transition-all duration-200 focus:border-blue-400 focus:ring-4 focus:ring-blue-500/10"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-800 placeholder-slate-400 outline-none transition-all duration-200 focus:border-blue-400 focus:ring-4 focus:ring-blue-500/10"
             placeholder="Application Goal"
           />
         </div>
 
         {/* Interview Goal */}
-        <div className="rounded-2xl border border-slate-100 bg-slate-50/70 p-4 transition-all duration-200 focus-within:border-amber-200 focus-within:bg-white focus-within:shadow-sm">
+        <div className="rounded-2xl border border-slate-100 bg-slate-50/70 p-2 transition-all duration-200 focus-within:border-amber-200 focus-within:bg-white focus-within:shadow-sm">
           <label className="mb-3 flex items-center gap-3">
             <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-amber-50 text-sm">
               💼
@@ -130,12 +128,10 @@ export default function GoalSettings({
 
             <span>
               <span className="block text-sm font-semibold text-slate-800">
-                Interview Goal
+                Interview Goal <span className="text-xs text-slate-400">(Target per month)</span>
               </span>
 
-              <span className="block text-xs text-slate-400">
-                Target interviews per month
-              </span>
+          
             </span>
           </label>
 
@@ -144,13 +140,13 @@ export default function GoalSettings({
             value={interviewGoal}
             min={1}
             onChange={(e) => setInterviewGoal(Number(e.target.value))}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm font-medium text-slate-800 placeholder-slate-400 outline-none transition-all duration-200 focus:border-amber-400 focus:ring-4 focus:ring-amber-500/10"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-800 placeholder-slate-400 outline-none transition-all duration-200 focus:border-amber-400 focus:ring-4 focus:ring-amber-500/10"
             placeholder="Interview Goal"
           />
         </div>
 
         {/* Offer Goal */}
-        <div className="rounded-2xl border border-slate-100 bg-slate-50/70 p-4 transition-all duration-200 focus-within:border-emerald-200 focus-within:bg-white focus-within:shadow-sm">
+        <div className="rounded-2xl border border-slate-100 bg-slate-50/70 p-2 transition-all duration-200 focus-within:border-emerald-200 focus-within:bg-white focus-within:shadow-sm">
           <label className="mb-3 flex items-center gap-3">
             <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-50 text-sm">
               🎉
@@ -158,12 +154,12 @@ export default function GoalSettings({
 
             <span>
               <span className="block text-sm font-semibold text-slate-800">
-                Offer Goal
+                Offer Goal <span className="text-xs text-slate-400">
+                (Target offers per month)
+              </span>
               </span>
 
-              <span className="block text-xs text-slate-400">
-                Target offers per month
-              </span>
+              
             </span>
           </label>
 
@@ -172,7 +168,7 @@ export default function GoalSettings({
             value={offerGoal}
             min={1}
             onChange={(e) => setOfferGoal(Number(e.target.value))}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm font-medium text-slate-800 placeholder-slate-400 outline-none transition-all duration-200 focus:border-emerald-400 focus:ring-4 focus:ring-emerald-500/10"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-800 placeholder-slate-400 outline-none transition-all duration-200 focus:border-emerald-400 focus:ring-4 focus:ring-emerald-500/10"
             placeholder="Offer Goal"
           />
         </div>

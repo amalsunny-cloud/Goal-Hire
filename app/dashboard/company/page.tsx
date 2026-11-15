@@ -27,6 +27,9 @@ export default function CompanyDashboardPage() {
   >([]);
   const [applications, setApplications] = useState<Application[]>([]);
 
+  const panelClassName =
+    "rounded-3xl border border-slate-200 bg-taupe-100 p-1 shadow-sm transition-shadow duration-200 hover:shadow-md";
+
   const fetchData = useCallback(async (isManualRefresh = false) => {
     try {
       if (isManualRefresh) {

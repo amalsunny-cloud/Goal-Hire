@@ -51,6 +51,7 @@ export default function ApplicationNotes({
   return (
     <div className="rounded-3xl p-3 sm:p-5">
       {/* Header */}
+      
       <div className="mb-6 flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
         <div className="flex min-w-0 items-center gap-3">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-blue-100 bg-blue-50 text-blue-600">

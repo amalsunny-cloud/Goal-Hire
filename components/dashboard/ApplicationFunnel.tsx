@@ -46,7 +46,7 @@ export default function ApplicationFunnel({
   }
 
   return (
-    <div className="rounded-3xl bg-white p-6 transition-shadow duration-200">
+    <div className="rounded-3xl bg-white p-6 transition-shadow duration-200 h-full">
 
       {/* Header */}
       <div className="mb-7 flex items-start justify-between gap-4">

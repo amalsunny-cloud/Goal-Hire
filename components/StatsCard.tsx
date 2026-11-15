@@ -39,27 +39,27 @@ interface StatsCardProps {
 
 const toneClasses = {
   sky: {
-    bg: "bg-sky-100/60 border-sky-100 hover:border-sky-200",
+    bg: "bg-white/30 rounded-3xl backdrop-blur-xs  border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.36),inset_0_1px_0_0_rgba(255,255,255,0.35)]",
     icon: "bg-sky-100 text-sky-600",
     number: "text-slate-900",
   },
   blue: {
-    bg: "bg-blue-100/60 border-blue-100 hover:border-blue-200",
+    bg: "bg-white/30 rounded-3xl backdrop-blur-xs  border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.36),inset_0_1px_0_0_rgba(255,255,255,0.35)]",
     icon: "bg-blue-100 text-blue-600",
     number: "text-slate-900",
   },
   indigo: {
-    bg: "bg-indigo-100/60 border-indigo-100 hover:border-indigo-200",
+    bg: "bg-white/30 rounded-3xl backdrop-blur-xs  border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.36),inset_0_1px_0_0_rgba(255,255,255,0.35)]",
     icon: "bg-indigo-100 text-indigo-600",
     number: "text-slate-900",
   },
   cyan: {
-    bg: "bg-cyan-100/60 border-cyan-100 hover:border-cyan-200",
+    bg: "bg-white/30 rounded-3xl backdrop-blur-xs border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.36),inset_0_1px_0_0_rgba(255,255,255,0.35)]",
     icon: "bg-cyan-100 text-cyan-600",
     number: "text-slate-900",
   },
   slate: {
-    bg: "bg-slate-100 border-slate-200 hover:border-slate-300",
+    bg: "bg-white/30 rounded-3xl backdrop-blur-xs border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.36),inset_0_1px_0_0_rgba(255,255,255,0.35)]",
     icon: "bg-slate-100 text-slate-600",
     number: "text-slate-900",
   },
@@ -80,7 +80,7 @@ export default function StatsCard({
       className={`rounded-2xl border p-4 shadow-sm transition-all duration-200 hover:shadow-md ${currentTone.bg}`}
     >
       <div className="flex items-center justify-between">
-        <p className="text-sm font-medium text-slate-500">{title}</p>
+        <p className="text-sm font-medium text-gray-300">{title}</p>
 
         <div
           className={`flex h-8 w-8 items-center justify-center rounded-lg ${currentTone.icon}`}
@@ -97,7 +97,7 @@ export default function StatsCard({
 
       <div className="mt-3 h-px bg-slate-200/60" />
 
-      <p className="mt-3 text-xs text-slate-400">
+      <p className="mt-3 text-xs text-slate-900">
         {subtitle || `${title} overview`}
       </p>
     </div>

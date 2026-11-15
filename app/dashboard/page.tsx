@@ -246,7 +246,7 @@ export default function Dashboard() {
   const funnelData = getFunnelData(applications);
 
   const panelClassName =
-    "rounded-3xl border border-slate-200 bg-white p-1 shadow-sm transition-shadow duration-200 hover:shadow-md";
+    "rounded-3xl border border-slate-200 bg-taupe-100 p-1 shadow-sm transition-shadow duration-200 hover:shadow-md";
   const tabs = [
     { id: "overview", label: "Overview", icon: LayoutDashboard },
     { id: "analytics", label: "Analytics", icon: BarChart3 },
@@ -255,10 +255,10 @@ export default function Dashboard() {
   ] as const;
 
   return (
-    <div className="min-h-screen bg-slate-50 px-4 py-6 text-slate-800 sm:px-6 sm:py-8 lg:px-8">
+    <div className="min-h-screen bg-mist-200 px-4 py-2 text-slate-800 sm:px-6 sm:py-4">
       <div className="mx-auto max-w-7xl space-y-7">
-        <div className="space-y-6 bg-slate-400/10 p-3 rounded-3xl shadow-sm sm:p-6 lg:p-8">
-        <header className="rounded-3xl border border-slate-800 p-5  sm:p-7 lg:p-8 bg-blue-950/90 px-6 py-6 text-white sm:px-10 sm:py-9">
+        <div className="space-y-6 bg-mist-600 p-3 rounded-3xl shadow-sm sm:p-6 lg:p-4">
+        <header className="rounded-3xl border border-slate-800 p-5  sm:p-7 lg:p-8 bg-mist-800 px-6 py-6 text-white sm:px-10 sm:py-9">
           <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
             <DashboardHeader
               applicationCount={applicationCount}
@@ -276,8 +276,6 @@ export default function Dashboard() {
                 Company Insights
               </Link>
 
-              
-
               <Link href="/dashboard/profile" className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white px-4 py-2.5 text-sm font-medium text-slate-900 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-blue-50">
                 <UserCircle className="h-4 w-4" />
                 <span>Profile</span>
@@ -293,7 +291,7 @@ export default function Dashboard() {
         <DashboardStats applications={applications} />
         </div>
 
-        <div className="mx-auto w-full max-w-3xl overflow-x-auto rounded-3xl border border-white/20 bg-blue-950/90 p-2 shadow-[0_8px_32px_0_rgba(0,0,0,0.08)] backdrop-blur-xl">
+        <div className="mx-auto w-full max-w-3xl overflow-x-auto rounded-3xl border border-white/20 bg-mist-700 p-2 shadow-[0_8px_32px_0_rgba(0,0,0,0.08)] backdrop-blur-xs">
           <div className="flex min-w-max justify-center gap-1">
             {tabs.map((tab) => {
               const Icon = tab.icon;
@@ -409,7 +407,8 @@ export default function Dashboard() {
 
         {activeTab === "applications" && (
           <div className="space-y-5">
-            <div className="mx-auto max-w-5xl rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7 lg:p-8">
+            <div className={panelClassName}>
+            <div className="mx-auto max-w-7xl rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7 lg:p-8">
               <div className="mb-8 flex items-center gap-4 border-b border-slate-100 pb-6">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-blue-100 bg-blue-50 text-blue-600">
                   <Sparkles className="h-5 w-5" />
@@ -428,6 +427,11 @@ export default function Dashboard() {
 
               <ApplicationForm onAddSuccess={handleAddApplication} />
             </div>
+
+            </div>
+
+        
+        <div className={panelClassName}>
             <div className="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm transition-shadow duration-200 hover:shadow-md">
               <h2 className="mb-4 text-2xl text-start font-bold tracking-tight text-slate-900 m-4 mx-4">
                 Application List
@@ -475,7 +479,8 @@ export default function Dashboard() {
                 onStatusChange={updateStatus}
               />
             </div>
-          </div>
+            </div>
+            </div>
         )}
       </div>
     </div>

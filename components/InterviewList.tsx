@@ -115,15 +115,7 @@ export default function InterviewList({ interviews }: InterviewListProps) {
     <div className="space-y-5">
       {/* Section Header */}
       <div className="flex items-center justify-between gap-4">
-        <div>
-          <h2 className="text-xl font-bold tracking-tight text-start text-slate-900 sm:text-2xl">
-            Interviews
-          </h2>
-          <p className="mt-1 text-xs text-slate-500 sm:text-sm">
-            Track your interview rounds and outcomes.
-          </p>
-        </div>
-
+        
         <div className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-600 shadow-sm">
           {interviews.length}{" "}
           {interviews.length === 1 ? "Interview" : "Interviews"}

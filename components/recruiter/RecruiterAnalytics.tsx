@@ -1,6 +1,7 @@
 import { Recruiter } from "@/types/recruiter";
-import StatsCard from "../StatsCard";
 import { RecruiterCommunication } from "@/types/recruiterCommunication";
+import { ChartColumn } from "lucide-react";
+import SubStatsCard from "../SubStatsCard";
 
 interface Props {
   recruiters: Recruiter[];
@@ -63,15 +64,21 @@ export default function RecruiterAnalytics({
     sortedMethods.length > 0 ? sortedMethods[0][0] : "None";
 
   return (
-    <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+    <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 h-full">
       {/* Header */}
       <div className="mb-6 flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
         <div>
-          <h2 className="text-xl font-bold tracking-tight text-start text-slate-900 sm:text-2xl">
-            Recruiter Analytics
-          </h2>
+          <div className="flex gap-4 items-center">
+            <div className="w-fit h-fit p-2 rounded-xl bg-mist-600/30 border border-mist-800/30">
+              <ChartColumn />
+            </div>
 
-          <p className="mt-1 text-xs leading-5 text-slate-500 sm:text-sm">
+            <h2 className="text-xl font-bold tracking-tight text-start text-slate-900 sm:text-2xl">
+              Recruiter Analytics
+            </h2>
+          </div>
+
+          <p className="mt-3 text-xs leading-5 text-slate-500 sm:text-sm">
             Track recruiter activity, follow-ups, and communication.
           </p>
         </div>
@@ -83,48 +90,32 @@ export default function RecruiterAnalytics({
 
       {/* Stats with varied shades of blue background tones */}
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-        <StatsCard
+        <SubStatsCard
           title="Total Recruiters"
           value={totalRecruiters}
           tone="blue"
         />
 
-        <StatsCard
+        <SubStatsCard
           title="Communications"
           value={totalCommunications}
           tone="indigo"
         />
 
-        <StatsCard
-          title="Contacted Today"
-          value={contactedToday}
-          tone="sky"
-        />
+        <SubStatsCard title="Contacted Today" value={contactedToday} tone="sky" />
 
-        <StatsCard
-          title="Follow-up Today"
-          value={followUpToday}
-          tone="cyan"
-        />
+        <SubStatsCard title="Follow-up Today" value={followUpToday} tone="cyan" />
 
-        <StatsCard
-          title="Overdue"
-          value={overdue}
-          tone="slate"
-        />
+        <SubStatsCard title="Overdue" value={overdue} tone="slate" />
 
-        <StatsCard
+        <SubStatsCard
           title="Contacted This Week"
           value={contactedThisWeek}
-          tone="blue"
+          tone="emerald"
         />
 
         <div className="sm:col-span-2">
-          <StatsCard
-            title="Top Method"
-            value={mostUsedMethod}
-            tone="indigo"
-          />
+          <SubStatsCard title="Top Method" value={mostUsedMethod} tone="olive" />
         </div>
       </div>
     </div>

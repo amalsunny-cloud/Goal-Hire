@@ -36,6 +36,9 @@ export default function RecruiterSection({ applicationId }: Props) {
 
   const [company, setCompany] = useState("");
 
+   const panelClassName =
+    "rounded-3xl border border-slate-200 bg-taupe-100 p-1 shadow-sm transition-shadow duration-200 hover:shadow-md";
+
 useEffect(() => {
   const fetchApplication = async () => {
     try {
@@ -166,6 +169,7 @@ useEffect(() => {
     <div className="space-y-7">
       {/* Recruiter Form + Analytics */}
       <div className="grid grid-cols-1 gap-5 lg:gap-6 rounded-3xl p-0 sm:p-6 lg:grid-cols-2">
+        <div className={panelClassName}>
         <RecruiterForm
           applicationId={applicationId}
           onSuccess={() => {
@@ -173,11 +177,14 @@ useEffect(() => {
             fetchCommunications();
           }}
         />
+        </div>
 
+      <div className={panelClassName}>
         <RecruiterAnalytics
           recruiters={recruiters}
           communications={communications}
         />
+      </div>
       </div>
 
       {/* Recruiter Overview */}

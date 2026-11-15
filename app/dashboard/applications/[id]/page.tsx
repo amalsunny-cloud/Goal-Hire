@@ -18,6 +18,8 @@ import {
   Clock,
   ExternalLink,
   Edit3,
+  MessagesSquare,
+  Footprints,
 } from "lucide-react";
 import AttachmentSection from "@/components/application/AttachmentSection";
 
@@ -28,6 +30,8 @@ interface ApplicationDetailsPageProps {
 export default async function ApplicationDetailsPage({
   params,
 }: ApplicationDetailsPageProps) {
+  const panelClassName =
+    "rounded-3xl border border-slate-200 bg-taupe-100 p-1 shadow-sm transition-shadow duration-200 hover:shadow-md";
   await connectDB();
 
   const user = await getUser();
@@ -121,7 +125,7 @@ export default async function ApplicationDetailsPage({
         </div>
 
         {/* Main Header / Hero Card */}
-        <div className="border border-slate-200/80 p-4 sm:p-8 rounded-3xl space-y-6 bg-linear-to-br from-slate-950 via-blue-950 to-indigo-900 px-5 text-white shadow-2xl shadow-blue-950/20 sm:px-10 sm:py-9">
+        <div className="border border-slate-200/80 p-4 sm:p-8 rounded-3xl space-y-6 bg-linear-to-br from-slate-950 via-blue-950 to-indigo-900 px-5 text-white shadow-2xl shadow-blue-950/20 sm:px-10 sm:py-9 mb-5">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="space-y-1">
               <div className="flex items-center gap-2.5">
@@ -210,7 +214,9 @@ export default async function ApplicationDetailsPage({
                   View Listing ↗
                 </a>
               ) : (
-                <p className="font-semibold text-slate-400 text-lg mt-3">None</p>
+                <p className="font-semibold text-slate-700 text-lg mt-3">
+                  None
+                </p>
               )}
             </div>
 
@@ -238,31 +244,46 @@ export default async function ApplicationDetailsPage({
           </div>
         </div>
 
-        <div className="bg-white border border-slate-200/80 p-4 rounded-2xl mt-6 shadow-sm">
-          <ApplicationNotes
-            applicationId={application._id.toString()}
-            initialNotes={application.notes || ""}
-          />
+        <div className={panelClassName}>
+          <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-sm ">
+            <ApplicationNotes
+              applicationId={application._id.toString()}
+              initialNotes={application.notes || ""}
+            />
+          </div>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 lg:col-span-2 space-y-6 mt-6 lg:space-y-0 lg:gap-6">
+        <div className="grid grid-cols-1 lg:col-span-2 space-y-6 mt-6 lg:space-y-0 lg:gap-6">
           {/* Notes Card */}
 
           {/* Interviews Schedule Form */}
-          <div className="bg-white border border-slate-200/80 p-6 rounded-2xl shadow-sm space-y-4">
-            <h2 className="text-2xl tracking-tight font-semibold text-slate-800">
-              Schedule Interview
-            </h2>
-            <InterviewForm applicationId={application._id.toString()} />
+          <div className={panelClassName}>
+            <div className="bg-white border border-slate-200/80 p-6 rounded-2xl shadow-sm h-full space-y-4">
+              <div className="flex gap-4">
+                <MessagesSquare />
+
+                <h2 className="text-2xl tracking-tight font-semibold text-slate-800">
+                  Schedule Interview
+                </h2>
+              </div>
+              <InterviewForm applicationId={application._id.toString()} />
+            </div>
           </div>
 
           {/* Interviews List */}
-          <div className="bg-white border border-slate-200/80 p-6 rounded-2xl shadow-sm space-y-4">
-            <h2 className="text-2xl tracking-tight font-semibold text-slate-800">
-              Interview Rounds
-            </h2>
-            <div className="flex flex-col justify-center items-center border border-slate-200/80 p-6 rounded-2xl space-y-4">
-              <InterviewList interviews={interviews} />
+          <div className={panelClassName}>
+            <div className="bg-white border border-slate-200/80 p-6 rounded-2xl shadow-sm space-y-4">
+              <div className="flex gap-4 items-center">
+                <div className="p-2 w-fit rounded-xl bg-olive-600/20 border border-olive-300">
+                  <Footprints />
+                </div>
+                <h2 className="text-2xl tracking-tight text-start font-semibold text-slate-800">
+                  Interview Rounds
+                </h2>
+              </div>
+              <div className="p-6 rounded-2xl space-y-4">
+                <InterviewList interviews={interviews} />
+              </div>
             </div>
           </div>
         </div>
@@ -281,7 +302,6 @@ export default async function ApplicationDetailsPage({
 
         <div className="">
           <div className="space-y-6">
-            
             <div className="bg-white border border-slate-200/80 p-6 rounded-2xl shadow-sm space-y-4 mt-4">
               {/* File Upload & Attachments */}
               <AttachmentSection applicationId={application._id.toString()} />

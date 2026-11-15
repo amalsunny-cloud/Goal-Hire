@@ -96,7 +96,7 @@ export default function KanbanBoard({
 
   return (
     <DragDropContext onDragEnd={onDragEnd}>
-      <div className="rounded-3xl p-5 sm:p-5">
+      <div className="rounded-3xl bg-white p-5 sm:p-5">
         {/* Board Header */}
         <div className="mb-5 flex items-center justify-between gap-4">
           <div>

@@ -67,7 +67,7 @@ export default function InterviewForm({
   return (
     <form
       onSubmit={handleSubmit}
-      className="mt-4 space-y-5 rounded-3xl p-5 sm:p-6"
+      className="mt-4 space-y-4 text-start rounded-3xl p-5 sm:p-6"
     >
       {/* Interview Round */}
       <div className="space-y-2">
@@ -87,7 +87,7 @@ export default function InterviewForm({
 
       {/* Interview Date */}
       <div className="space-y-2">
-        <label className="text-xs font-semibold text-slate-700">
+        <label className="text-xs text-start font-semibold text-slate-700">
           Interview Date
         </label>
 
