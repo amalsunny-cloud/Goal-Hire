@@ -160,37 +160,29 @@ export default function CommunicationCard({
         </>
       )}
 
-      <ResponseBadge
-        responded={communication.responded}
-        responseType={communication.responseType}
-      />
-
+      <div className="mt-2">
+        <ResponseBadge
+          responded={communication.responded}
+          responseType={communication.responseType}
+        />
+      </div>
 
       {communication.responded && (
-  <div className="mt-5 border-t border-gray-300/80 pt-4">
-    <h3 className="font-semibold mb-3">
-      Recruiter Response
-    </h3>
+        <div className="mt-5 border-t border-gray-300/80 pt-4">
+          <h3 className="font-semibold mb-3">Recruiter Response</h3>
 
-    <p>
-      <strong>Date:</strong>{" "}
-      {communication.responseDate
-        ? new Date(communication.responseDate).toLocaleDateString("en-GB")
-        : "Not set"}
-    </p>
+          <p>
+            <strong>Date:</strong>{" "}
+            {communication.responseDate
+              ? new Date(communication.responseDate).toLocaleDateString("en-GB")
+              : "Not set"}
+          </p>
 
-    <p className="mt-2">
-      <strong>Response:</strong>{" "}
-      {communication.responseType}
-    </p>
-
-    <p className="mt-3 whitespace-pre-wrap text-gray-700">
-      {communication.responseNotes || "No notes"}
-    </p>
-  </div>
-)}
-
-
+          <p className="mt-3 whitespace-pre-wrap text-gray-700">
+            {communication.responseNotes || "No notes"}
+          </p>
+        </div>
+      )}
 
       <div className="flex justify-center flex-wrap gap-2.5 sm:gap-3 mt-5">
         {editing ? (
@@ -233,14 +225,16 @@ export default function CommunicationCard({
         ) : (
           <button
             onClick={() => setEditing(true)}
-            className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-xl text-sm cursor-pointer font-medium transition-colors">
+            className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-xl text-sm cursor-pointer font-medium transition-colors"
+          >
             Edit
           </button>
         )}
 
         <button
           onClick={onDelete}
-          className="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-xl cursor-pointer text-sm font-medium transition-colors">
+          className="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-xl cursor-pointer text-sm font-medium transition-colors"
+        >
           Delete
         </button>
 

@@ -59,7 +59,7 @@ export default function ApplicationTimeline({
 
   if (loading) {
     return (
-      <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+      <div className="rounded-3xl border border-slate-200 bg-white shadow-sm h-full">
         {/* Header */}
         <div className="mb-6 flex items-start gap-3 border-b border-slate-100 pb-5">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-indigo-100 bg-indigo-50 text-indigo-600">
@@ -103,7 +103,7 @@ export default function ApplicationTimeline({
 
   if (events.length === 0) {
     return (
-      <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+      <div className="rounded-3xl border border-slate-200 bg-white shadow-sm ">
         {/* Header */}
         <div className="mb-6 flex items-start gap-3 border-b border-slate-100 pb-5">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-indigo-100 bg-indigo-50 text-indigo-600">
@@ -142,9 +142,9 @@ export default function ApplicationTimeline({
   }
 
   return (
-    <div className="border-t border-slate-200 bg-white p-5 sm:p-6">
+    <div className="border-t border-slate-200 bg-white">
       {/* Header */}
-      <div className="mb-7 flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
+      <div className="mb-7 mt-4 flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
         <div className="flex items-start gap-3">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-indigo-100 bg-indigo-50 text-indigo-600">
             <span className="text-lg">🕒</span>
@@ -177,7 +177,7 @@ export default function ApplicationTimeline({
               </div>
 
               {/* Event Card */}
-              <div className="rounded-2xl border border-slate-100 bg-slate-50/70 p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-200 hover:bg-white hover:shadow-sm">
+              <div className="rounded-2xl border border-slate-100 bg-slate-50/70 p-4 transition-all duration-200 hover:shadow-sm">
                 <p className="text-sm font-semibold leading-6 text-slate-800">
                   {event.message}
                 </p>

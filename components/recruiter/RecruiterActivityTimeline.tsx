@@ -24,6 +24,8 @@ export default function RecruiterActivityTimeline({
   const events: RecruiterActivityTimelineEvent[] = [];
 
   recruiters.forEach((recruiter) => {
+    if (!recruiter.createdAt) return; // Skip if date is missing
+
     events.push({
       id: recruiter._id,
       date: recruiter.createdAt,
@@ -34,6 +36,8 @@ export default function RecruiterActivityTimeline({
   });
 
   communications.forEach((communication) => {
+    if (!communication.date) return;
+
     events.push({
       id: communication._id,
       date: communication.date,
@@ -42,10 +46,10 @@ export default function RecruiterActivityTimeline({
       type: "Communication",
     });
 
-    if (communication.responded) {
+    if (communication.responded && communication.responseDate) {
       events.push({
         id: `${communication._id}-response`,
-        date: communication.responseDate!,
+        date: communication.responseDate,
         title: "Recruiter Responded",
         description: communication.responseType || "Response",
         type: "Response",
@@ -66,7 +70,10 @@ export default function RecruiterActivityTimeline({
   });
 
   const getDateLabel = (dateString: string) => {
+    if (!dateString) return "Unknown Date";
+
     const date = new Date(dateString);
+    if (isNaN(date.getTime())) return "Invalid Date";
 
     date.setHours(0, 0, 0, 0);
     const today = new Date();
@@ -235,6 +242,8 @@ export default function RecruiterActivityTimeline({
     }
   };
 
+  console.log("groupedEevents in 238:",groupedEvents);
+  
   return (
     <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
       {/* Header */}

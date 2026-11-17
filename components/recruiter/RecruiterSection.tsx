@@ -189,63 +189,87 @@ useEffect(() => {
 
       {/* Recruiter Overview */}
       <div className="space-y-5">
+        <div className={panelClassName}>
         <RecruiterCalendar recruiters={recruiters} />
+          </div>
 
+          <div className={panelClassName}>
         <RecruiterReminderPanel recruiters={recruiters} />
-
+</div>
+          <div className={panelClassName}>
         <ResponseAnalytics communications={communications} />
+        </div>
       </div>
 
       {/* Conversion Analytics */}
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
+        <div className={panelClassName}>
         <ResponsePieChart communications={communications} />
+        </div>
 
+<div className={panelClassName}>
         <RecruiterConversionFunnel
           recruiters={recruiters}
           communications={communications}
         />
       </div>
+      </div>
 
       {/* Recruiter Leaderboard */}
+      <div className={panelClassName}>
       <RecruiterLeaderboard
         recruiters={recruiters}
         communications={communications}
       />
+      </div>
 
       {/* Export */}
+      <div className={panelClassName}>
       <RecruiterExport
         recruiters={recruiters}
         communications={communications}
       />
+      </div>
 
       {/* Communication Analytics */}
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
+        <div className={panelClassName}>
         <CommunicationMethodChart
           communications={communications}
         />
-
+        </div>
+<div className={panelClassName}>
         <MonthlyCommunicationChart
           communications={communications}
         />
+        </div>
       </div>
 
       {/* Follow-up Analytics */}
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
+        <div className={panelClassName}>
         <FollowUpStatusChart recruiters={recruiters} />
+        </div>
 
+<div className={panelClassName}>
         <CommunicationTrendChart
           communications={communications}
         />
       </div>
+      </div>
 
       {/* Activity Timeline */}
+      <div className={panelClassName}>
       <RecruiterActivityTimeline
         recruiters={recruiters}
         communications={communications}
       />
+      </div>
 
       {/* Recruiters */}
-      <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+      <div className={panelClassName}>
+
+      <div className="rounded-3xl p-5 bg-white shadow-sm sm:p-6">
         {/* Header */}
         <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
@@ -267,7 +291,7 @@ useEffect(() => {
         </div>
 
         {recruiters.length > 0 && (
-          <div className="mb-6 rounded-2xl border border-slate-200 bg-slate-50/60 p-3 sm:p-4">
+          <div className="mb-6 rounded-2xl">
             <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
               {/* Search */}
               <div className="md:col-span-1">
@@ -370,6 +394,7 @@ useEffect(() => {
             ))}
           </div>
         )}
+      </div>
       </div>
     </div>
   );

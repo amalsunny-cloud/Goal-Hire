@@ -293,16 +293,18 @@ export default async function ApplicationDetailsPage({
 
         {/* Application Timeline */}
 
-        <div className="bg-white border border-slate-200/80 p-6 rounded-2xl shadow-sm space-y-4 mt-4">
-          <h2 className="text-2xl tracking-tight font-semibold text-slate-800">
+<div className={panelClassName}>
+        <div className="bg-white border border-slate-200/80 p-6 rounded-2xl shadow-sm space-y-4">
+          <h2 className="text-2xl text-start tracking-tight font-bold text-slate-800">
             Application Timeline
           </h2>
           <ApplicationTimeline applicationId={application._id.toString()} />
         </div>
+        </div>
 
-        <div className="">
+        <div className={panelClassName}>
           <div className="space-y-6">
-            <div className="bg-white border border-slate-200/80 p-6 rounded-2xl shadow-sm space-y-4 mt-4">
+            <div className="bg-white border border-slate-200/80 p-6 rounded-2xl shadow-sm space-y-4">
               {/* File Upload & Attachments */}
               <AttachmentSection applicationId={application._id.toString()} />
             </div>

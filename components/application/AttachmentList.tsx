@@ -122,7 +122,7 @@ export default function AttachmentList({
   };
 
   return (
-    <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+    <div className="bg-white p-5 mt-3 border-t border-gray-300/50 sm:p-6">
       {/* Header */}
       <div className="mb-6 flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
         <div className="flex items-start gap-3">
@@ -168,7 +168,7 @@ export default function AttachmentList({
           {attachments.map((attachment) => (
             <div
               key={attachment._id}
-              className="group flex flex-col gap-4 rounded-2xl border border-slate-100 bg-slate-50/60 p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-200 hover:bg-white hover:shadow-sm sm:flex-row sm:items-center sm:justify-between"
+              className="group flex flex-col gap-4 rounded-2xl border border-slate-100 bg-slate-50/60 p-4 transition-all duration-200  hover:shadow-sm sm:flex-row sm:items-center sm:justify-between"
             >
               {/* File Info */}
               {/* <a

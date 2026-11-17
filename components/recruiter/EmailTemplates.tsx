@@ -81,7 +81,7 @@ export default function EmailTemplates({
   };
 
   return (
-    <div className="mt-5 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+    <div className="mt-5 rounded-3xl bg-white">
       {/* Header */}
       <div className="mb-6 flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
         <div>

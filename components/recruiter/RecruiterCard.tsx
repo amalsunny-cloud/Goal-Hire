@@ -121,7 +121,7 @@ export default function RecruiterCard({
   };
 
   return (
-    <div className="rounded-3xl bg-white p-2 transition-all duration-200 sm:p-6">
+    <div className="rounded-3xl bg-white transition-all duration-200">
       {/* Recruiter Header */}
       <div className="mb-5 flex flex-col gap-4 border-b border-slate-100 pb-5 sm:flex-row sm:items-start sm:justify-between">
         <div className="min-w-0 flex-1">
@@ -132,21 +132,21 @@ export default function RecruiterCard({
               className="w-full rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-sm font-semibold text-slate-800 placeholder:text-slate-400 outline-none transition-all duration-200 focus:border-blue-400 focus:bg-white focus:ring-4 focus:ring-blue-500/10"
             />
           ) : (
-            <div>
-              <h2 className="text-xl font-bold tracking-tight text-slate-900">
+            <div className="mx-4">
+              <h2 className="text-xl text-start font-bold tracking-tight text-slate-900">
                 {recruiter.name}
               </h2>
 
-              <p className="mt-1 text-xs text-slate-500">
+              <p className="mt-1 text-start text-xs text-slate-500">
                 Recruiter contact
               </p>
             </div>
           )}
         </div>
-
         <div className="shrink-0">
           <RecruiterStatusBadge nextFollowUp={recruiter.nextFollowUp} />
         </div>
+
       </div>
 
       {/* Tags */}

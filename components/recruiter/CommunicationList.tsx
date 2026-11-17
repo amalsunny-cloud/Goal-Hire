@@ -139,7 +139,7 @@ export default function CommunicationList({ recruiterId, refreshKey = 0 }: Props
   });
 
   return (
-    <div className="mt-6 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+    <div className="mt-6 rounded-3xl bg-white">
       {/* Header */}
       <div className="mb-6 flex flex-col gap-4 border-b border-slate-100 pb-5 lg:flex-row lg:items-start lg:justify-between">
         <div className="flex items-start gap-3">
@@ -167,7 +167,7 @@ export default function CommunicationList({ recruiterId, refreshKey = 0 }: Props
       </div>
 
       {/* Filters */}
-      <div className="mb-7 rounded-2xl border border-slate-200 bg-slate-50/60 p-3 sm:p-4">
+      <div className="mb-7 sm:p-4">
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-[1fr_auto]">
           <input
             type="text"

@@ -66,15 +66,15 @@ export default function RecruiterReminderPanel({ recruiters }: Props) {
   const ReminderSection = ({
     title,
     recruiters,
-    color,
+    
   }: {
     title: string;
     recruiters: Recruiter[];
-    color: string;
+    
   }) => (
     <div className="mb-8 last:mb-0">
       <div className="mb-4 flex items-center gap-2.5">
-        <div className={`h-2.5 w-2.5 rounded-full ${color}`} />
+        
 
         <h3 className="text-sm font-bold tracking-tight text-slate-900 sm:text-base">
           {title}
@@ -200,25 +200,25 @@ export default function RecruiterReminderPanel({ recruiters }: Props) {
       <ReminderSection
         title="🔴 Overdue"
         recruiters={overdue}
-        color="bg-rose-500"
+        
       />
 
       <ReminderSection
         title="🟡 Today"
         recruiters={todayList}
-        color="bg-amber-500"
+        
       />
 
       <ReminderSection
         title="🔵 Tomorrow"
         recruiters={tomorrowList}
-        color="bg-blue-500"
+        
       />
 
       <ReminderSection
         title="🟢 Upcoming"
         recruiters={upcoming}
-        color="bg-emerald-500"
+        
       />
       </div>
     </div>

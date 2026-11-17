@@ -64,7 +64,7 @@ export default function ResponsePieChart({
   const hasData = data.length > 0;
 
   return (
-    <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+    <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 h-full">
       {/* Header */}
       <div className="mb-6 flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
         <div>

@@ -83,7 +83,7 @@ export default function ApplicationNotes({
       {editing ? (
         <>
           {/* Editor */}
-          <div className="rounded-2xl border border-slate-200 bg-slate-50/60 p-2">
+          <div className="rounded-2xl p-2">
             <textarea
               value={notes}
               onChange={(e) => setNotes(e.target.value)}

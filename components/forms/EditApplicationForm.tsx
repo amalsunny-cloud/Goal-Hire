@@ -111,7 +111,7 @@ export default function EditApplicationForm({ application }: any) {
             </div>
 
             <div>
-              <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+              <h2 className="text-xl text-start font-bold tracking-tight text-slate-900 sm:text-2xl">
                 Edit Application
               </h2>
 
@@ -135,7 +135,7 @@ export default function EditApplicationForm({ application }: any) {
               </div>
 
               <div>
-                <p className="font-semibold">No changes yet</p>
+                <p className="font-semibold text-start">No changes yet</p>
 
                 <p className="mt-0.5 text-xs leading-5 text-amber-600">
                   You haven't made any edits to this application yet.
