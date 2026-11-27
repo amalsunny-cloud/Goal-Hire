@@ -242,12 +242,12 @@ function WidgetTitle({ count }: { count?: number }) {
           )}
         </div>
 
-        <p className="mt-1 text-xs text-slate-500">
+        <p className="mt-1 text-xs text-start text-slate-500">
           Stay on top of the next step
         </p>
       </div>
 
-      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-amber-100 bg-amber-50 text-amber-600">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-mist-100 bg-mist-100 text-mist-600">
         <BellRing className="h-4 w-4" />
       </span>
 
@@ -302,10 +302,10 @@ function ReminderRow({
         text-slate-700
         transition-all
         duration-200
-        hover:-translate-y-0.5
+       
         hover:border-slate-200
         hover:bg-white
-        hover:shadow-sm
+       
       "
     >
       {/* Status indicator */}

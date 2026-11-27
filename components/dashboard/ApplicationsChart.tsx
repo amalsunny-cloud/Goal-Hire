@@ -66,11 +66,11 @@ export default function ApplicationsChart({
         </div>
 
         {/* Chart indicator */}
-        <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-blue-100 bg-blue-50">
+        <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-blue-100 bg-mist-100">
           <div className="flex items-end gap-0.5">
-            <span className="h-2.5 w-1.5 rounded-sm bg-blue-300" />
-            <span className="h-4 w-1.5 rounded-sm bg-blue-400" />
-            <span className="h-6 w-1.5 rounded-sm bg-blue-600" />
+            <span className="h-2.5 w-1.5 rounded-sm bg-mist-400" />
+            <span className="h-4 w-1.5 rounded-sm bg-mist-500" />
+            <span className="h-6 w-1.5 rounded-sm bg-mist-600/90" />
           </div>
         </div>
       </div>
@@ -122,7 +122,7 @@ export default function ApplicationsChart({
             {/* Tooltip */}
             <Tooltip
               cursor={{
-                fill: "rgba(59, 130, 246, 0.05)",
+                fill: "#f1f3f3",
               }}
               contentStyle={{
                 borderRadius: "14px",
@@ -137,7 +137,7 @@ export default function ApplicationsChart({
                 marginBottom: "4px",
               }}
               itemStyle={{
-                color: "#2563eb",
+                color: "#4b585b",
                 fontSize: "13px",
                 fontWeight: 600,
               }}
@@ -147,7 +147,7 @@ export default function ApplicationsChart({
             {/* Bars */}
             <Bar
               dataKey="applications"
-              fill="rgba(22, 36, 86, 0.9)"
+              fill="#4b585b"
               radius={[18, 18, 2, 2]}
               maxBarSize={22}
             />

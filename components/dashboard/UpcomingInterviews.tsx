@@ -64,12 +64,12 @@ export default function UpcomingInterviews({
               Upcoming Interviews
             </h2>
 
-            <p className="mt-1 text-xs text-slate-500">
+            <p className="mt-1 text-xs text-start text-slate-500">
               Your scheduled interviews
             </p>
           </div>
 
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-blue-100 bg-blue-50 text-blue-600">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-mist-100 bg-mist-100 text-mist-600">
             <CalendarDays className="h-4 w-4" />
           </div>
         </div>

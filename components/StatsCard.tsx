@@ -40,27 +40,27 @@ interface StatsCardProps {
 const toneClasses = {
   sky: {
     bg: "bg-white/30 rounded-3xl backdrop-blur-xs  border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.36),inset_0_1px_0_0_rgba(255,255,255,0.35)]",
-    icon: "bg-sky-100 text-sky-600",
+    icon: "bg-mist-400/20 text-white/70",
     number: "text-slate-900",
   },
   blue: {
     bg: "bg-white/30 rounded-3xl backdrop-blur-xs  border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.36),inset_0_1px_0_0_rgba(255,255,255,0.35)]",
-    icon: "bg-blue-100 text-blue-600",
+    icon: "bg-mist-400/20 text-white/70",
     number: "text-slate-900",
   },
   indigo: {
     bg: "bg-white/30 rounded-3xl backdrop-blur-xs  border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.36),inset_0_1px_0_0_rgba(255,255,255,0.35)]",
-    icon: "bg-indigo-100 text-indigo-600",
+    icon: "bg-mist-400/20 text-white/70",
     number: "text-slate-900",
   },
   cyan: {
     bg: "bg-white/30 rounded-3xl backdrop-blur-xs border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.36),inset_0_1px_0_0_rgba(255,255,255,0.35)]",
-    icon: "bg-cyan-100 text-cyan-600",
+    icon: "bg-mist-400/20 text-white/70",
     number: "text-slate-900",
   },
   slate: {
     bg: "bg-white/30 rounded-3xl backdrop-blur-xs border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.36),inset_0_1px_0_0_rgba(255,255,255,0.35)]",
-    icon: "bg-slate-100 text-slate-600",
+    icon: "bg-mist-400/20 text-white/70",
     number: "text-slate-900",
   },
 };
@@ -80,7 +80,7 @@ export default function StatsCard({
       className={`rounded-2xl border p-4 shadow-sm transition-all duration-200 hover:shadow-md ${currentTone.bg}`}
     >
       <div className="flex items-center justify-between">
-        <p className="text-sm font-medium text-gray-300">{title}</p>
+        <p className="text-sm font-medium text-mist-700">{title}</p>
 
         <div
           className={`flex h-8 w-8 items-center justify-center rounded-lg ${currentTone.icon}`}

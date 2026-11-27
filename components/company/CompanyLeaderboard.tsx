@@ -121,7 +121,7 @@ export default function CompanyLeaderboard({ companies }: Props) {
               )}`}
               className="group block min-w-0"
             >
-              <div className="relative min-w-0 rounded-2xl border border-slate-200 bg-slate-50/60 p-3 transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-200 hover:bg-white hover:shadow-sm sm:p-4">
+              <div className="relative min-w-0 rounded-2xl border border-slate-200 bg-slate-50/60 p-3 transition-all duration-200  hover:border-blue-200 hover:bg-white hover:shadow-sm sm:p-4">
                 <div className="flex min-w-0 flex-col gap-4">
                   {/* Left Side */}
                   <div className="flex min-w-0 items-start gap-2.5 sm:gap-3">

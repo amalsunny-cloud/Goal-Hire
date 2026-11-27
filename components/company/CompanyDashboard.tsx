@@ -205,7 +205,7 @@ export default function CompanyDashboard({
   return (
     <div className="mx-auto flex w-full max-w-7xl flex-col gap-6">
       {/* Navigation Tabs */}
-      <div className="mx-auto w-full max-w-3xl overflow-x-auto rounded-3xl border border-white/20 bg-blue-950/90 p-1.5 shadow-[0_8px_32px_0_rgba(0,0,0,0.08)] backdrop-blur-xl scrollbar-none">
+      <div className="mx-auto w-full max-w-3xl overflow-x-auto rounded-3xl border border-white/20 bg-mist-700 p-2 shadow-[0_8px_32px_0_rgba(0,0,0,0.08)] backdrop-blur-xs scrollbar-none">
         <div className="flex justify-center min-w-max items-center gap-1">
           <button
             onClick={() => setActiveTab("overview")}

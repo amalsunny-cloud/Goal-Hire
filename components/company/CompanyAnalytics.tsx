@@ -133,7 +133,7 @@ export default function CompanyAnalytics({ companies }: Props) {
           title="Companies"
           value={totalCompanies}
           subtitle="In pipeline"
-          badgeBg="bg-blue-50 text-blue-600 border-blue-100"
+          badgeBg="bg-mist-50 text-mist-600 border-mist-100"
           icon={<Building2 className="h-5 w-5" />}
         />
 
@@ -141,7 +141,7 @@ export default function CompanyAnalytics({ companies }: Props) {
           title="Recruiters"
           value={totalRecruiters}
           subtitle="Linked contacts"
-          badgeBg="bg-emerald-50 text-emerald-600 border-emerald-100"
+          badgeBg="bg-mist-50 text-mist-600 border-mist-100"
           icon={<Users className="h-5 w-5" />}
         />
 
@@ -149,7 +149,7 @@ export default function CompanyAnalytics({ companies }: Props) {
           title="Outreach"
           value={totalCommunications}
           subtitle="Messages logged"
-          badgeBg="bg-purple-50 text-purple-600 border-purple-100"
+          badgeBg="bg-mist-50 text-mist-600 border-mist-100"
           icon={<Mail className="h-5 w-5" />}
         />
 
@@ -161,7 +161,7 @@ export default function CompanyAnalytics({ companies }: Props) {
               ? "Good engagement"
               : "Ongoing outreach"
           }
-          badgeBg="bg-amber-50 text-amber-600 border-amber-100"
+          badgeBg="bg-mist-50 text-mist-600 border-mist-100"
           icon={<TrendingUp className="h-5 w-5" />}
         />
 
@@ -169,7 +169,7 @@ export default function CompanyAnalytics({ companies }: Props) {
           title="Active Target"
           value={activeCompanies}
           subtitle={`${activeRatio}% engaged`}
-          badgeBg="bg-rose-50 text-rose-600 border-rose-100"
+          badgeBg="bg-mist-50 text-mist-600 border-mist-100"
           icon={<Activity className="h-5 w-5" />}
         />
 
@@ -177,7 +177,7 @@ export default function CompanyAnalytics({ companies }: Props) {
           title="Top Performer"
           value={bestCompany ? bestCompany.company : "N/A"}
           subtitle={bestCompany ? `${bestCompany.responseRate}% rate` : ""}
-          badgeBg="bg-yellow-50 text-yellow-600 border-yellow-100"
+          badgeBg="bg-mist-50 text-mist-600 border-mist-100 "
           icon={<Trophy className="h-5 w-5" />}
         />
       </div>
@@ -190,7 +190,7 @@ export default function CompanyAnalytics({ companies }: Props) {
             {/* Header */}
             <div className="flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
               <div className="flex items-start gap-3">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-amber-100 bg-amber-50 text-amber-600">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-mist-100 bg-mist-50 text-mist-600">
                   <Trophy className="h-4 w-4" />
                 </div>
 
@@ -205,7 +205,7 @@ export default function CompanyAnalytics({ companies }: Props) {
                 </div>
               </div>
 
-              <span className="hidden shrink-0 rounded-xl border border-amber-200 bg-amber-50 px-2.5 py-1.5 text-[10px] font-bold uppercase tracking-wide text-amber-700 sm:block">
+              <span className="hidden shrink-0 rounded-xl border border-mist-200 bg-mist-50 px-2.5 py-1.5 text-[10px] font-bold uppercase tracking-wide text-mist-700 sm:block">
                 Top Rate
               </span>
             </div>
@@ -215,12 +215,12 @@ export default function CompanyAnalytics({ companies }: Props) {
                 {/* Company */}
                 <div className="flex items-center justify-between gap-4">
                   <div className="flex min-w-0 items-center gap-3">
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-amber-200 bg-amber-50 text-sm font-extrabold text-amber-700">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-mist-200 bg-mist-50 text-sm font-extrabold text-mist-700">
                       {getMonogram(bestCompany.company)}
                     </div>
 
                     <div className="min-w-0">
-                      <h4 className="truncate text-base font-extrabold text-slate-900 sm:text-lg">
+                      <h4 className="truncate text-base text-start font-extrabold text-slate-900 sm:text-lg">
                         {bestCompany.company}
                       </h4>
 
@@ -232,7 +232,7 @@ export default function CompanyAnalytics({ companies }: Props) {
                   </div>
 
                   <div className="shrink-0 text-right">
-                    <span className="text-2xl font-black tracking-tight text-emerald-600">
+                    <span className="text-2xl font-black tracking-tight text-mist-600">
                       {bestCompany.responseRate}%
                     </span>
 
@@ -255,7 +255,7 @@ export default function CompanyAnalytics({ companies }: Props) {
 
                   <div className="h-2.5 w-full overflow-hidden rounded-full bg-slate-200">
                     <div
-                      className="h-2.5 rounded-full bg-emerald-500 transition-all duration-500"
+                      className="h-2.5 rounded-full bg-mist-500 transition-all duration-500"
                       style={{ width: `${bestCompany.responseRate}%` }}
                     />
                   </div>
@@ -274,7 +274,7 @@ export default function CompanyAnalytics({ companies }: Props) {
                 href={`/dashboard/company/${encodeURIComponent(
                   bestCompany.company,
                 )}`}
-                className="inline-flex items-center gap-1.5 rounded-xl px-2 py-1 text-xs font-semibold text-blue-600 transition-all duration-200 hover:bg-blue-50 hover:text-blue-700"
+                className="inline-flex items-center gap-1.5 rounded-xl px-2 py-1 text-xs font-semibold text-mist-600 transition-all duration-200 hover:bg-mist-50 hover:text-mist-700"
               >
                 <span>
                   View {bestCompany.company} Intelligence
@@ -292,7 +292,7 @@ export default function CompanyAnalytics({ companies }: Props) {
             {/* Header */}
             <div className="flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
               <div className="flex items-start gap-3">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-purple-100 bg-purple-50 text-purple-600">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-mist-100 bg-mist-50 text-mist-600">
                   <Zap className="h-4 w-4" />
                 </div>
 
@@ -307,7 +307,7 @@ export default function CompanyAnalytics({ companies }: Props) {
                 </div>
               </div>
 
-              <span className="hidden shrink-0 rounded-xl border border-purple-200 bg-purple-50 px-2.5 py-1.5 text-[10px] font-bold uppercase tracking-wide text-purple-700 sm:block">
+              <span className="hidden shrink-0 rounded-xl border border-mist-200 bg-mist-50 px-2.5 py-1.5 text-[10px] font-bold uppercase tracking-wide text-mist-700 sm:block">
                 Most Active
               </span>
             </div>
@@ -317,12 +317,12 @@ export default function CompanyAnalytics({ companies }: Props) {
                 {/* Company */}
                 <div className="flex items-center justify-between gap-4">
                   <div className="flex min-w-0 items-center gap-3">
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-purple-200 bg-purple-50 text-sm font-extrabold text-purple-700">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-mist-200 bg-mist-50 text-sm font-extrabold text-mist-700">
                       {getMonogram(mostActiveCompany.company)}
                     </div>
 
                     <div className="min-w-0">
-                      <h4 className="truncate text-base font-extrabold text-slate-900 sm:text-lg">
+                      <h4 className="truncate text-base text-start font-extrabold text-slate-900 sm:text-lg">
                         {mostActiveCompany.company}
                       </h4>
 
@@ -334,7 +334,7 @@ export default function CompanyAnalytics({ companies }: Props) {
                   </div>
 
                   <div className="shrink-0 text-right">
-                    <span className="text-2xl font-black tracking-tight text-purple-600">
+                    <span className="text-2xl font-black tracking-tight text-mist-600">
                       {mostActiveCompany.communicationCount}
                     </span>
 
@@ -384,7 +384,7 @@ export default function CompanyAnalytics({ companies }: Props) {
                 href={`/dashboard/company/${encodeURIComponent(
                   mostActiveCompany.company,
                 )}`}
-                className="inline-flex items-center gap-1.5 rounded-xl px-2 py-1 text-xs font-semibold text-blue-600 transition-all duration-200 hover:bg-blue-50 hover:text-blue-700"
+                className="inline-flex items-center gap-1.5 rounded-xl px-2 py-1 text-xs font-semibold text-mist-600 transition-all duration-200 hover:bg-mist-50 hover:text-mist-700"
               >
                 <span>
                   View {mostActiveCompany.company} Intelligence

@@ -69,7 +69,7 @@ export default function RecentApplications({
               Recent Applications
             </h2>
 
-            <span className="flex h-6 min-w-6 items-center justify-center rounded-full bg-blue-50 px-2 text-[11px] font-bold text-blue-600">
+            <span className="flex h-6 min-w-6 items-center justify-center rounded-full bg-mist-100 px-2 text-[11px] font-bold text-mist-600">
               {recent.length}
             </span>
           </div>
@@ -79,7 +79,7 @@ export default function RecentApplications({
           </p>
         </div>
 
-        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-blue-100 bg-blue-50 text-blue-600">
+        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-mist-100 bg-mist-100 text-mist-600">
           <BriefcaseBusiness className="h-4 w-4" />
         </div>
       </div>
@@ -103,14 +103,14 @@ export default function RecentApplications({
               py-3
               transition-all
               duration-200
-              hover:-translate-y-0.5
+            
               hover:border-slate-200
               hover:bg-white
-              hover:shadow-sm
+              
             "
           >
             {/* Company icon */}
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white text-blue-600 shadow-sm ring-1 ring-slate-100">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white text-mist-600 shadow-sm ring-1 ring-slate-100">
               <BriefcaseBusiness className="h-4 w-4" />
             </div>
 

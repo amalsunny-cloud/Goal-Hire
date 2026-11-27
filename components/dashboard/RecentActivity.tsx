@@ -39,7 +39,7 @@ export default function RecentActivity({
           </p>
         </div>
 
-        <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-indigo-100 bg-indigo-50">
+        <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-mist-100 bg-mist-100">
           <span className="text-base">↗</span>
         </div>
       </div>

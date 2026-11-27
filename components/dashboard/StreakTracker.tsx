@@ -24,9 +24,9 @@ export default function StreakTracker({
         <div className="flex items-start gap-4">
 
           {/* Flame Icon */}
-          <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl shadow-sm">
+          <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl shadow-sm bg-olive-100 border border-mist-300/30">
             <Flame
-              className="h-7 w-7 text-blue-600"
+              className="h-7 w-7 text-mist-600"
               strokeWidth={2.2}
             />
           </div>
@@ -119,7 +119,7 @@ export default function StreakTracker({
 
       {/* Bottom message */}
       <div className="relative z-10 mt-6 flex items-center justify-center gap-2 text-sm text-slate-500">
-        <span className="h-1.5 w-1.5 rounded-full bg-indigo-500" />
+        <span className="h-1.5 w-1.5 rounded-full bg-mist-600" />
         Small steps lead to big opportunities.
       </div>
     </div>

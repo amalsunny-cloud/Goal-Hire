@@ -257,7 +257,7 @@ export default function Dashboard() {
   return (
     <div className="min-h-screen bg-mist-200 px-4 py-2 text-slate-800 sm:px-6 sm:py-4">
       <div className="mx-auto max-w-7xl space-y-7">
-        <div className="space-y-6 bg-mist-600 p-3 rounded-3xl shadow-sm sm:p-6 lg:p-4">
+        <div className="space-y-6 bg-mist-400/70 p-3 rounded-3xl shadow-sm sm:p-6 lg:p-4">
         <header className="rounded-3xl border border-slate-800 p-5  sm:p-7 lg:p-8 bg-mist-800 px-6 py-6 text-white sm:px-10 sm:py-9">
           <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
             <DashboardHeader
@@ -270,13 +270,13 @@ export default function Dashboard() {
             <div className="flex w-full flex-wrap items-center gap-2 lg:w-auto">
               <Link
                 href="/dashboard/company"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white px-4 py-2.5 text-sm font-medium text-slate-900 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-blue-50"
+                className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white px-4 py-2.5 text-sm font-medium text-slate-900 shadow-sm transition-all duration-200"
               >
-                <Building2 className="h-4 w-4 text-blue-600" />
+                <Building2 className="h-4 w-4 text-mist-600" />
                 Company Insights
               </Link>
 
-              <Link href="/dashboard/profile" className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white px-4 py-2.5 text-sm font-medium text-slate-900 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-blue-50">
+              <Link href="/dashboard/profile" className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white px-4 py-2.5 text-sm font-medium text-slate-900 shadow-sm transition-all duration-200">
                 <UserCircle className="h-4 w-4" />
                 <span>Profile</span>
               </Link>
